@@ -1,0 +1,6 @@
+@VendorService.Host_HostAddress = http://localhost:5145
+
+GET {{VendorService.Host_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

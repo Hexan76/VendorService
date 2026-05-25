@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/BuildingBlock/">
+    <Project Path="../building-block/src/Framework.BuildingBlock.Application.Contracts/Framework.BuildingBlock.Application.Contracts.csproj" />
+    <Project Path="../building-block/src/Framework.BuildingBlock.Application/Framework.BuildingBlock.Application.csproj" />
+    <Project Path="../building-block/src/Framework.BuildingBlock.Domain.Shared/Framework.BuildingBlock.Domain.Shared.csproj" />
+    <Project Path="../building-block/src/Framework.BuildingBlock.Domain/Framework.BuildingBlock.Domain.csproj" />
+    <Project Path="../building-block/src/Framework.BuildingBlock.EntityFrameworkCore/Framework.BuildingBlock.EntityFrameworkCore.csproj" />
+    <Project Path="../building-block/src/Framework.BuildingBlock.HttpApi/Framework.BuildingBlock.HttpApi.csproj" />
+  </Folder>
+  <Project Path="VendorService.Application.Contracts/VendorService.Application.Contracts.csproj" />
+  <Project Path="VendorService.Application/VendorService.Application.csproj" />
+  <Project Path="VendorService.Domain.Shared/VendorService.Domain.Shared.csproj" />
+  <Project Path="VendorService.Domain/VendorService.Domain.csproj" />
+  <Project Path="VendorService.EntityFrameworkCore/VendorService.EntityFrameworkCore.csproj" />
+  <Project Path="VendorService.Host/VendorService.Host.csproj" />
+  <Project Path="VendorService.HttpApi/VendorService.HttpApi.csproj" />
+</Solution>
